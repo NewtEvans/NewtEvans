@@ -1,6 +1,6 @@
 ## Oh hello there 👋
 
-I'm Newt, a beginning programmer from the Czech Republic.
+I'm [Newt](https://newtworks.cz), a beginning programmer from the Czech Republic.
 I’m trying to enter the world of programming and grow into a real developer. My dream is to gain as much experience as possible and one day work in the videogame industry.
 
 My main tech stack is **Java**, **Spring Boot**, and **React**. I also have basic knowledge of **JavaScript**, **HTML & CSS**, and **Python**.
