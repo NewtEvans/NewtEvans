@@ -5,7 +5,7 @@ I’m trying to enter the world of programming and grow into a real developer. M
 
 My main tech stack is **Java**, **Spring Boot**, and **React**. I also have basic knowledge of **JavaScript**, **HTML & CSS**, and **Python**.
 
-Currently, I’m trying to improve my agentic development skills so I work on mobile [sudoku]() application.
+Currently, I’m trying to improve my agentic development skills so I work on mobile [sudoku](https://github.com/NewtEvans/sudoku) application.
 
 Fun Facts:
 - I used to be very sporty (football, futsal, and floorball), but after several injuries I can now only go to the gym.
